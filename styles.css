@@ -1,0 +1,77 @@
+/*Fondo de la página*/
+body {
+    background-color: #9da3a4;
+    font-family: arial;
+    color: #604d53;
+    margin: 50px;
+    padding: 20px;
+}
+
+/*Contenedor donde se encuentra el texto*/
+div {
+    background-color: #ffdbda;
+    padding: 35px;
+    border-radius: 20px;
+    border: 2px solid #d5c5c8;
+}
+
+/*Título de la receta*/
+h1 {
+    color: #db7f8e;
+    text-align: center;
+    font-size: 52px;
+    font-family: Georgia;
+}
+
+/*Subtítulo y encabezado*/
+h2 {
+    color: #db7f8e;
+    text-align: center;
+    font-size: 30px;
+    font-weight: normal;
+    margin-top: 0;
+}
+
+h3 {
+    color: #db7f8e;
+    text-align: center;
+    font-size: 25px;
+}
+
+/* Líneas separadoras */
+hr {
+    height: 2px;
+    background-color: #db7f8e;
+    border: none;
+    margin: 25px 0;
+}
+
+/* Listas */
+ul,
+ol {
+    padding-left: 35px;
+}
+
+li {
+    line-height: 1.8;
+}
+
+/*Imagen de la tarta*/
+img {
+    display: block;
+    margin: auto;
+    width: 380px;
+    border-radius: 35px;
+    border: 2px solid #9da3a4;
+    box-shadow: 5px 10px 25px #604d53;
+}
+
+/*Título del resultado*/
+.final {
+    color: #db7f8e;
+}
+
+/*Párrafo final con el enlace*/
+.enlace {
+    text-align: center;
+}
